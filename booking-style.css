@@ -1,0 +1,96 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f9fafc;
+    color: #16375b;
+    line-height: 1.6;
+}
+
+/* Main containers */
+.container,
+.panel,
+.card,
+.booking-container {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+    border: 1px solid #edf0f5;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #16375b;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Buttons */
+button,
+.btn,
+.btn-primary,
+input[type="submit"] {
+    background: linear-gradient(135deg, #e5488b, #cf3f7d);
+    color: white;
+    border: none;
+    border-radius: 999px;
+    padding: 14px 24px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+button:hover,
+.btn:hover,
+.btn-primary:hover,
+input[type="submit"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(229,72,139,0.25);
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    padding: 12px;
+    background: white;
+    font-size: 15px;
+    width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #e5488b;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(229,72,139,0.12);
+}
+
+/* Links */
+a {
+    color: #e5488b;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #cf3f7d;
+}
+
+/* Appointment tiles */
+.appointment,
+.slot,
+.time-slot {
+    border-radius: 10px;
+    border: 1px solid #edf0f5;
+    padding: 12px;
+    transition: 0.2s ease;
+}
+
+.appointment:hover,
+.slot:hover,
+.time-slot:hover {
+    border-color: #e5488b;
+    background: #fff7fb;
+}
